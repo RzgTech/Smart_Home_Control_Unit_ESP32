@@ -5,3 +5,14 @@
 *.o
 *.d
 *.lst
+# ESP-IDF generated files
+build/
+sdkconfig.old
+
+# ESP-IDF command output logs
+idf_py_stderr_output_*
+idf_py_stdout_output_*
+*.obj
+
+# VS Code
+.vscode/

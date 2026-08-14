@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "proj-workspace",
-    "project_version":    "1",
+    "project_version":    "efea6af-dirty",
     "project_path":       "C:/Users/Vahid/Documents/Embedded_Projects/Smart_Home_Control_Unit_ESP32/proj-workspace",
     "idf_path":           "C:/esp/v6.0.2/esp-idf",
     "build_dir":          "C:/Users/Vahid/Documents/Embedded_Projects/Smart_Home_Control_Unit_ESP32/proj-workspace/build",
